@@ -1,0 +1,96 @@
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/main_layout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<RelativeLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:gravity="center_vertical|center_horizontal|center"
+		android:orientation="vertical"
+		android:background="@color/light_blue_500">
+
+		<TextView
+			android:id="@+id/textView"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:fontFamily="@font/lemon"
+			android:gravity="center_vertical|center_horizontal"
+			android:layout_margin="8dp"
+			android:textSize="16dp"
+			android:text="Analisis Penyematan Pesan ke Dalam Video Menggunakan Algoritma RSA Dan LSB2bit"
+			android:textColor="@color/white"/>
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical"
+			android:layout_gravity="center"
+			android:gravity="center"
+			android:layout_marginLeft="32dp"
+			android:layout_marginRight="32dp"
+			android:layout_marginBottom="32dp"
+			android:layout_alignParentBottom="true">
+
+			<Button
+				android:layout_margin="8dp"
+				android:padding="8dp"
+				android:id="@+id/btn_main_choose_encode"
+				android:layout_width="match_parent"
+				android:layout_height="60dp"
+				android:background="@color/white"
+				android:text="PENGAMANAN"
+				android:textColor="@color/black"
+				android:fontFamily="@font/lemon"
+				android:textSize="16sp" />
+
+			<Button
+				android:layout_margin="8dp"
+				android:padding="8dp"
+				android:id="@+id/btn_main_choose_decode"
+				android:layout_width="match_parent"
+				android:layout_height="60dp"
+				android:background="@color/white"
+				android:text="PENGEMBALIAN"
+				android:textSize="16sp"
+				android:textColor="@color/black"
+				android:fontFamily="@font/lemon"/>
+
+			<Button
+				android:id="@+id/btn_main_send_video"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_margin="8dp"
+				android:background="@color/grey_800"
+				android:padding="8dp"
+				android:text="@string/main_send_video"
+				android:textSize="22sp"
+				android:visibility="gone" />
+
+			<Button
+				android:id="@+id/btn_main_choose_settings"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_margin="8dp"
+				android:background="@drawable/button_bg"
+				android:padding="8dp"
+				android:text="@string/settings_string"
+				android:textSize="22sp"
+				android:visibility="gone"/>
+
+			<Button
+				android:id="@+id/btn_main_choose_about"
+				android:layout_width="match_parent"
+				android:layout_height="60dp"
+				android:layout_margin="8dp"
+				android:background="@color/white"
+				android:padding="8dp"
+				android:text="PANDUAN"
+				android:textSize="16sp"
+				android:textColor="@color/black"
+				android:fontFamily="@font/lemon"/>
+		</LinearLayout>
+	</RelativeLayout>
+</android.support.constraint.ConstraintLayout>

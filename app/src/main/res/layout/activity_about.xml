@@ -1,0 +1,97 @@
+<ScrollView android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	xmlns:android="http://schemas.android.com/apk/res/android">
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="activities.SettingsActivity"
+	android:background="@color/white">
+   	<!-- Title bar -->
+	<RelativeLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:background="@color/blue_500"
+		android:minHeight="56dp">
+
+		<ImageButton
+			android:id="@+id/btn_back_about"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_alignParentLeft="true"
+			android:layout_centerInParent="true"
+			android:layout_marginLeft="7dp"
+			android:background="@android:color/transparent"
+			android:contentDescription="@string/back_string"
+			android:minHeight="45dip"
+			android:minWidth="25dip"
+			android:src="@drawable/ic_ab_back_holo_dark_am" />
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_centerInParent="true"
+			android:layout_toRightOf="@id/btn_back_about"
+			android:paddingBottom="10dp"
+			android:paddingLeft="5dp"
+			android:paddingTop="10dp"
+			android:text="PANDUAN"
+			android:textColor="#FFFFFF"
+			android:textSize="16sp" />
+	</RelativeLayout>
+
+	<RelativeLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+
+			<TextView
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:text="@string/description_about_string"
+				android:textColor="@android:color/black"
+				android:textSize="16dp"
+				android:fontFamily="@font/labsans"
+				android:layout_margin="16dp"/>
+
+			<TextView
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:text="Panduan Penggunaan Aplikasi"
+				android:textColor="@android:color/black"
+				android:textSize="16dp"
+				android:fontFamily="@font/labsans"/>
+
+			<TextView
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="left"
+				android:padding="16dp"
+				android:text="@string/pengamanan"
+				android:textColor="@android:color/black"
+				android:textSize="16dp"
+				android:fontFamily="@font/labsans"
+				android:layout_margin="10dp"/>
+
+			<TextView
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="left"
+				android:padding="16dp"
+				android:text="@string/pengembalian"
+				android:textColor="@android:color/black"
+				android:textSize="16dp"
+				android:fontFamily="@font/labsans"
+				android:layout_margin="10dp"/>
+		</LinearLayout>
+	</RelativeLayout>
+	<!-- Content -->
+</LinearLayout>
+</ScrollView>
